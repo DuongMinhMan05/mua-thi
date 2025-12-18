@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivation Jar – Hũ động viên mùa thi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snow-container"></div>
+    
+    <div class="container">
+        <h1 class="title">🎄 Hũ Động Viên Mùa Thi 🎄</h1>
+        <p class="subtitle">Nhấn vào hũ để nhận một lời chúc may mắn nhé!</p>
+        
+        <div class="jar-container" id="jar">
+            <div class="jar">
+                <div class="lid"></div>
+                <div class="glass">
+                    <div class="paper-slips">
+                        <!-- Decorative paper slips inside -->
+                        <span style="--i:1"></span>
+                        <span style="--i:2"></span>
+                        <span style="--i:3"></span>
+                        <span style="--i:4"></span>
+                        <span style="--i:5"></span>
+                    </div>
+                    <div class="label">Motivation</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="message-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <div class="decoration">🎅✨</div>
+                <p id="motivation-text"></p>
+                <img id="motivation-image" src="" alt="" style="max-width: 100%; height: auto; margin-top: 15px; border-radius: 10px; display: none;">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
